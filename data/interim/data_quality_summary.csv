@@ -1,0 +1,6 @@
+table,rows,columns,duplicate_rows,duplicate_ids,missing_ids,total_null_cells,min_date,max_date
+customers.csv,180,4,0,0,0,0,2024-01-06,2025-11-29
+subscriptions.csv,180,10,0,0,0,153,2024-01-06,2025-11-29
+subscription_events.csv,35,7,0,0,0,0,2024-06-23,2026-09-21
+payments.csv,1748,7,0,0,0,0,2024-01-01,2025-12-01
+marketing_spend.csv,24,3,0,0,0,0,2024-01-01,2025-12-01

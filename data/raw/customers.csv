@@ -1,0 +1,181 @@
+customer_id,signup_date,acquisition_channel,segment
+C0001,2024-03-03,Organic,Startup
+C0002,2025-06-26,Referral,Startup
+C0003,2025-04-03,Paid Search,Startup
+C0004,2024-11-03,Paid Search,SMB
+C0005,2024-10-30,Organic,SMB
+C0006,2025-08-24,Paid Search,SMB
+C0007,2024-03-01,Paid Search,Startup
+C0008,2025-05-03,Organic,SMB
+C0009,2024-05-21,Organic,Mid-Market
+C0010,2024-03-07,Social,Mid-Market
+C0011,2025-01-04,Social,Startup
+C0012,2025-11-14,Referral,Startup
+C0013,2025-05-30,Organic,Startup
+C0014,2025-06-17,Social,Startup
+C0015,2025-05-17,Referral,SMB
+C0016,2025-07-05,Referral,SMB
+C0017,2024-12-25,Paid Search,Startup
+C0018,2024-03-30,Organic,SMB
+C0019,2025-08-11,Organic,SMB
+C0020,2024-11-11,Social,Startup
+C0021,2024-12-16,Paid Search,Mid-Market
+C0022,2024-09-16,Organic,Startup
+C0023,2024-05-07,Organic,Mid-Market
+C0024,2025-10-11,Paid Search,Startup
+C0025,2025-07-01,Organic,Mid-Market
+C0026,2025-03-27,Social,Mid-Market
+C0027,2024-10-09,Referral,Mid-Market
+C0028,2025-07-30,Referral,Mid-Market
+C0029,2025-01-17,Paid Search,SMB
+C0030,2024-11-06,Paid Search,SMB
+C0031,2024-11-11,Paid Search,SMB
+C0032,2024-06-08,Paid Search,Startup
+C0033,2024-03-05,Organic,SMB
+C0034,2025-01-23,Paid Search,SMB
+C0035,2025-09-14,Organic,Mid-Market
+C0036,2024-02-14,Paid Search,SMB
+C0037,2025-08-24,Organic,SMB
+C0038,2025-08-03,Organic,SMB
+C0039,2024-07-13,Organic,Startup
+C0040,2025-03-18,Paid Search,Startup
+C0041,2024-04-25,Organic,SMB
+C0042,2025-06-15,Social,SMB
+C0043,2025-05-06,Paid Search,Startup
+C0044,2024-09-05,Organic,SMB
+C0045,2024-02-17,Paid Search,SMB
+C0046,2025-11-11,Organic,Startup
+C0047,2024-11-08,Social,SMB
+C0048,2025-09-18,Paid Search,SMB
+C0049,2025-04-20,Referral,Startup
+C0050,2025-06-29,Organic,Mid-Market
+C0051,2025-06-16,Paid Search,Mid-Market
+C0052,2024-05-16,Paid Search,SMB
+C0053,2024-09-12,Social,Startup
+C0054,2024-11-23,Paid Search,SMB
+C0055,2024-12-14,Paid Search,Mid-Market
+C0056,2024-01-31,Organic,SMB
+C0057,2025-01-18,Organic,Mid-Market
+C0058,2024-04-18,Paid Search,SMB
+C0059,2025-06-05,Paid Search,SMB
+C0060,2025-04-23,Organic,Startup
+C0061,2025-10-08,Referral,SMB
+C0062,2025-06-06,Social,Startup
+C0063,2024-09-14,Organic,SMB
+C0064,2025-11-09,Paid Search,Mid-Market
+C0065,2024-10-15,Organic,Startup
+C0066,2024-08-16,Referral,SMB
+C0067,2025-09-26,Organic,Startup
+C0068,2024-09-16,Referral,SMB
+C0069,2024-02-23,Referral,Startup
+C0070,2024-11-25,Referral,Mid-Market
+C0071,2025-07-11,Organic,Startup
+C0072,2024-05-12,Social,Mid-Market
+C0073,2024-11-20,Organic,Mid-Market
+C0074,2024-04-01,Organic,SMB
+C0075,2025-04-26,Paid Search,SMB
+C0076,2024-11-29,Paid Search,SMB
+C0077,2024-08-19,Referral,Mid-Market
+C0078,2024-06-08,Referral,Startup
+C0079,2025-01-30,Organic,SMB
+C0080,2025-04-14,Social,Startup
+C0081,2025-10-21,Organic,SMB
+C0082,2024-11-02,Paid Search,Startup
+C0083,2024-04-22,Organic,SMB
+C0084,2025-08-06,Social,SMB
+C0085,2025-03-17,Organic,SMB
+C0086,2025-05-05,Organic,SMB
+C0087,2024-03-09,Paid Search,SMB
+C0088,2024-08-06,Social,SMB
+C0089,2025-06-22,Social,SMB
+C0090,2025-08-06,Referral,SMB
+C0091,2024-11-01,Social,Mid-Market
+C0092,2025-07-18,Social,Startup
+C0093,2025-08-13,Paid Search,Startup
+C0094,2024-09-28,Organic,Startup
+C0095,2025-09-21,Referral,SMB
+C0096,2024-07-21,Referral,SMB
+C0097,2024-06-16,Paid Search,SMB
+C0098,2025-04-23,Organic,SMB
+C0099,2025-03-22,Referral,Startup
+C0100,2024-04-07,Organic,Mid-Market
+C0101,2025-08-06,Social,SMB
+C0102,2024-05-20,Organic,Startup
+C0103,2025-07-18,Organic,SMB
+C0104,2024-01-06,Referral,Startup
+C0105,2025-07-12,Organic,Startup
+C0106,2025-07-05,Organic,Startup
+C0107,2025-07-01,Paid Search,Mid-Market
+C0108,2025-04-11,Social,SMB
+C0109,2024-11-26,Organic,SMB
+C0110,2025-05-09,Organic,SMB
+C0111,2024-07-13,Referral,SMB
+C0112,2025-07-01,Social,Mid-Market
+C0113,2025-01-24,Paid Search,SMB
+C0114,2024-11-17,Organic,SMB
+C0115,2024-12-20,Organic,SMB
+C0116,2025-02-02,Organic,Mid-Market
+C0117,2024-01-27,Organic,SMB
+C0118,2024-04-07,Referral,Mid-Market
+C0119,2024-06-21,Organic,Startup
+C0120,2024-03-21,Paid Search,Mid-Market
+C0121,2024-11-04,Referral,SMB
+C0122,2025-04-13,Paid Search,Startup
+C0123,2025-04-03,Organic,SMB
+C0124,2024-11-26,Referral,SMB
+C0125,2025-08-22,Referral,Startup
+C0126,2025-01-31,Referral,SMB
+C0127,2024-02-25,Organic,Mid-Market
+C0128,2025-06-20,Organic,Startup
+C0129,2025-02-06,Social,SMB
+C0130,2025-03-20,Paid Search,SMB
+C0131,2025-01-31,Organic,Startup
+C0132,2025-01-23,Paid Search,Mid-Market
+C0133,2024-03-04,Referral,SMB
+C0134,2025-01-27,Social,Startup
+C0135,2025-07-11,Organic,Mid-Market
+C0136,2024-08-01,Social,Mid-Market
+C0137,2025-02-26,Organic,Startup
+C0138,2024-01-22,Paid Search,Mid-Market
+C0139,2024-08-31,Paid Search,Startup
+C0140,2024-11-02,Organic,Mid-Market
+C0141,2025-11-19,Organic,SMB
+C0142,2024-05-30,Paid Search,SMB
+C0143,2024-07-12,Social,Startup
+C0144,2024-10-13,Paid Search,Mid-Market
+C0145,2025-11-26,Social,Startup
+C0146,2025-08-21,Referral,Startup
+C0147,2024-01-25,Paid Search,Startup
+C0148,2024-06-12,Referral,SMB
+C0149,2025-07-29,Organic,Startup
+C0150,2024-02-10,Organic,Mid-Market
+C0151,2025-08-22,Referral,SMB
+C0152,2024-07-16,Referral,Startup
+C0153,2025-10-05,Organic,Startup
+C0154,2024-07-24,Paid Search,Startup
+C0155,2024-10-31,Paid Search,SMB
+C0156,2025-04-09,Social,Mid-Market
+C0157,2024-03-29,Paid Search,Startup
+C0158,2025-01-25,Paid Search,Mid-Market
+C0159,2024-12-20,Paid Search,Startup
+C0160,2025-07-03,Paid Search,Mid-Market
+C0161,2025-11-29,Referral,Mid-Market
+C0162,2025-04-10,Social,SMB
+C0163,2024-10-13,Paid Search,SMB
+C0164,2024-10-11,Organic,Mid-Market
+C0165,2024-10-19,Organic,Startup
+C0166,2025-07-24,Referral,Startup
+C0167,2024-08-13,Referral,Startup
+C0168,2024-04-27,Organic,SMB
+C0169,2024-08-22,Organic,SMB
+C0170,2024-01-16,Paid Search,SMB
+C0171,2024-03-15,Organic,Mid-Market
+C0172,2024-03-04,Referral,Startup
+C0173,2025-06-24,Organic,SMB
+C0174,2025-05-21,Organic,Startup
+C0175,2025-05-03,Social,Startup
+C0176,2024-11-19,Organic,SMB
+C0177,2025-05-17,Organic,Mid-Market
+C0178,2024-04-23,Organic,SMB
+C0179,2025-09-23,Organic,Startup
+C0180,2024-12-17,Organic,SMB

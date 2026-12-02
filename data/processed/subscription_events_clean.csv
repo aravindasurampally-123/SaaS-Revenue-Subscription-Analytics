@@ -1,0 +1,36 @@
+event_id,subscription_id,customer_id,event_type,event_date,old_plan,new_plan,is_valid_in_window,validation_note,discount_rate,billing_interval,plan,segment,acquisition_channel,month,implied_mrr_delta,expansion_mrr,contraction_mrr
+E0001,S00020,C0020,upgrade,2025-05-04,Basic,Pro,True,valid,0.1,annual,Basic,Startup,Social,2025-05,45.0,45.0,0.0
+E0002,S00043,C0043,upgrade,2025-08-19,Pro,Business,True,valid,0.0,annual,Pro,Startup,Paid Search,2025-08,70.0,70.0,0.0
+E0003,S00154,C0154,downgrade,2025-07-04,Business,Pro,True,valid,0.1,monthly,Business,Startup,Paid Search,2025-07,-63.0,0.0,63.0
+E0004,S00079,C0079,upgrade,2025-06-18,Basic,Pro,True,valid,0.1,monthly,Basic,SMB,Organic,2025-06,45.0,45.0,0.0
+E0005,S00146,C0146,upgrade,2025-12-06,Pro,Business,True,valid,0.0,monthly,Pro,Startup,Referral,2025-12,70.0,70.0,0.0
+E0006,S00016,C0016,upgrade,2026-04-28,Pro,Business,False,after_reporting_window_2025_12_31,0.2,monthly,Pro,SMB,Referral,2026-04,56.0,0.0,0.0
+E0007,S00025,C0025,upgrade,2026-05-20,Basic,Pro,False,after_reporting_window_2025_12_31,0.0,monthly,Basic,Mid-Market,Organic,2026-05,50.0,0.0,0.0
+E0008,S00069,C0069,downgrade,2024-11-14,Business,Pro,True,valid,0.2,monthly,Business,Startup,Referral,2024-11,-56.0,0.0,56.0
+E0009,S00114,C0114,upgrade,2025-02-24,Pro,Business,True,valid,0.0,monthly,Pro,SMB,Organic,2025-02,70.0,70.0,0.0
+E0010,S00119,C0119,upgrade,2024-09-28,Pro,Business,True,valid,0.0,monthly,Pro,Startup,Organic,2024-09,70.0,70.0,0.0
+E0011,S00094,C0094,upgrade,2025-04-08,Pro,Business,True,valid,0.0,monthly,Pro,Startup,Organic,2025-04,70.0,70.0,0.0
+E0012,S00160,C0160,upgrade,2026-02-01,Basic,Pro,False,after_reporting_window_2025_12_31,0.0,monthly,Basic,Mid-Market,Paid Search,2026-02,50.0,0.0,0.0
+E0013,S00070,C0070,upgrade,2025-12-29,Pro,Business,False,after_subscription_end_date,0.1,monthly,Pro,Mid-Market,Referral,2025-12,63.0,0.0,0.0
+E0014,S00143,C0143,upgrade,2024-12-16,Pro,Business,True,valid,0.0,annual,Pro,Startup,Social,2024-12,70.0,70.0,0.0
+E0015,S00046,C0046,downgrade,2026-03-16,Business,Pro,False,after_reporting_window_2025_12_31,0.0,annual,Business,Startup,Organic,2026-03,-70.0,0.0,0.0
+E0016,S00017,C0017,upgrade,2026-01-10,Pro,Business,False,after_reporting_window_2025_12_31; after_subscription_end_date,0.0,monthly,Pro,Startup,Paid Search,2026-01,70.0,0.0,0.0
+E0017,S00052,C0052,upgrade,2024-09-05,Basic,Pro,True,valid,0.0,monthly,Basic,SMB,Paid Search,2024-09,50.0,50.0,0.0
+E0018,S00126,C0126,downgrade,2025-04-09,Business,Pro,True,valid,0.1,monthly,Business,SMB,Referral,2025-04,-63.0,0.0,63.0
+E0019,S00097,C0097,upgrade,2025-01-05,Basic,Pro,True,valid,0.2,monthly,Basic,SMB,Paid Search,2025-01,40.0,40.0,0.0
+E0020,S00057,C0057,upgrade,2025-08-02,Pro,Business,True,valid,0.0,monthly,Pro,Mid-Market,Organic,2025-08,70.0,70.0,0.0
+E0021,S00098,C0098,upgrade,2026-01-18,Basic,Pro,False,after_reporting_window_2025_12_31,0.1,annual,Basic,SMB,Organic,2026-01,45.0,0.0,0.0
+E0022,S00121,C0121,upgrade,2025-10-28,Basic,Pro,False,after_subscription_end_date,0.1,monthly,Basic,SMB,Referral,2025-10,45.0,0.0,0.0
+E0023,S00144,C0144,upgrade,2025-10-25,Basic,Pro,False,after_subscription_end_date,0.0,monthly,Basic,Mid-Market,Paid Search,2025-10,50.0,0.0,0.0
+E0024,S00031,C0031,upgrade,2025-04-18,Pro,Business,True,valid,0.0,monthly,Pro,SMB,Paid Search,2025-04,70.0,70.0,0.0
+E0025,S00010,C0010,upgrade,2025-04-04,Basic,Pro,True,valid,0.0,monthly,Basic,Mid-Market,Social,2025-04,50.0,50.0,0.0
+E0026,S00173,C0173,downgrade,2026-03-26,Business,Pro,False,after_reporting_window_2025_12_31,0.2,monthly,Business,SMB,Organic,2026-03,-56.0,0.0,0.0
+E0027,S00061,C0061,upgrade,2025-12-30,Pro,Business,True,valid,0.0,annual,Pro,SMB,Referral,2025-12,70.0,70.0,0.0
+E0028,S00019,C0019,upgrade,2026-08-25,Basic,Pro,False,after_reporting_window_2025_12_31,0.0,monthly,Basic,SMB,Organic,2026-08,50.0,0.0,0.0
+E0029,S00149,C0149,upgrade,2025-11-12,Basic,Pro,True,valid,0.0,monthly,Basic,Startup,Organic,2025-11,50.0,50.0,0.0
+E0030,S00174,C0174,upgrade,2026-02-05,Pro,Business,False,after_reporting_window_2025_12_31,0.0,monthly,Pro,Startup,Organic,2026-02,70.0,0.0,0.0
+E0031,S00110,C0110,upgrade,2026-04-02,Basic,Pro,False,after_reporting_window_2025_12_31,0.2,monthly,Basic,SMB,Organic,2026-04,40.0,0.0,0.0
+E0032,S00056,C0056,upgrade,2024-06-23,Pro,Business,True,valid,0.1,monthly,Pro,SMB,Organic,2024-06,63.0,63.0,0.0
+E0033,S00141,C0141,upgrade,2026-04-20,Pro,Business,False,after_reporting_window_2025_12_31,0.0,monthly,Pro,SMB,Organic,2026-04,70.0,0.0,0.0
+E0034,S00127,C0127,upgrade,2024-10-03,Basic,Pro,True,valid,0.0,monthly,Basic,Mid-Market,Organic,2024-10,50.0,50.0,0.0
+E0035,S00067,C0067,downgrade,2026-09-21,Business,Pro,False,after_reporting_window_2025_12_31,0.0,monthly,Business,Startup,Organic,2026-09,-70.0,0.0,0.0

@@ -1,0 +1,23 @@
+{
+  "cac_supported": false,
+  "ltv_supported": false,
+  "total_marketing_spend_recorded": 132296.0,
+  "organic_spend_recorded": 34725.0,
+  "expected_channel_month_pairs": 96,
+  "actual_channel_month_pairs": 24,
+  "months_with_spend_by_channel": {
+    "Organic": 6,
+    "Paid Search": 6,
+    "Referral": 6,
+    "Social": 6
+  },
+  "cac_blockers": [
+    "marketing_spend.csv records only 24 of 96 expected (month, channel) pairs (1 channel per month), whereas customers.csv records signups across all 4 channels every month.",
+    "Organic channel contains $34,725 of unattributed spend without campaign IDs or attribution windows.",
+    "No direct spend-to-cohort attribution key exists between marketing_spend.csv and acquired customers."
+  ],
+  "ltv_blockers": [
+    "Gross margin percentage and cost-to-serve (COGS) are not provided in any source dataset.",
+    "Subscription lifecycle upgrades/downgrades in subscription_events.csv are unsynced with billing amounts in payments.csv."
+  ]
+}

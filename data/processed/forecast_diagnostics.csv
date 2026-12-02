@@ -1,0 +1,2 @@
+supported,history_months,horizon_months,monthly_slope_usd,intercept_usd,r_squared,holdout_months,holdout_mae_usd,holdout_mape_pct,caveat
+True,24,6,460.98,169.75,0.9917,6,221.8,2.29,"Baseline OLS linear trend on 24 synthetic months. Note that 2025-12 had 0 new signups, so future actuals depend on whether customer acquisition resumes at historical pace."

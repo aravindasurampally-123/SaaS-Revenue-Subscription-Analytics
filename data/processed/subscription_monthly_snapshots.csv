@@ -1,0 +1,2072 @@
+month,subscription_id,customer_id,plan,billing_interval,segment,acquisition_channel,normalized_mrr,active_mrr,new_mrr,churned_mrr,is_active_month_end,is_new_in_month,is_cancelled_in_month
+2024-01,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,71.1,0.0,True,True,False
+2024-01,S00104,C0104,Pro,annual,Startup,Referral,79.0,79.0,79.0,0.0,True,True,False
+2024-01,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,29.0,0.0,True,True,False
+2024-01,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,134.1,0.0,True,True,False
+2024-01,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,119.2,0.0,True,True,False
+2024-01,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,29.0,0.0,True,True,False
+2024-02,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,119.2,0.0,True,True,False
+2024-02,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,26.1,0.0,True,True,False
+2024-02,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-02,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,119.2,0.0,True,True,False
+2024-02,S00104,C0104,Pro,annual,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-02,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-02,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,29.0,0.0,True,True,False
+2024-02,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-02,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-02,S00150,C0150,Pro,monthly,Mid-Market,Organic,71.1,71.1,71.1,0.0,True,True,False
+2024-02,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-03,S00001,C0001,Basic,annual,Startup,Organic,29.0,29.0,29.0,0.0,True,True,False
+2024-03,S00007,C0007,Basic,monthly,Startup,Paid Search,29.0,29.0,29.0,0.0,True,True,False
+2024-03,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,29.0,0.0,True,True,False
+2024-03,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,79.0,0.0,True,True,False
+2024-03,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,71.1,0.0,True,True,False
+2024-03,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-03,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2024-03,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-03,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2024-03,S00087,C0087,Basic,monthly,SMB,Paid Search,29.0,29.0,29.0,0.0,True,True,False
+2024-03,S00104,C0104,Pro,annual,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-03,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-03,S00120,C0120,Pro,annual,Mid-Market,Paid Search,79.0,79.0,79.0,0.0,True,True,False
+2024-03,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-03,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,29.0,0.0,True,True,False
+2024-03,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-03,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-03,S00150,C0150,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-03,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,71.1,0.0,True,True,False
+2024-03,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-03,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,79.0,0.0,True,True,False
+2024-03,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,79.0,0.0,True,True,False
+2024-04,S00001,C0001,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-04,S00007,C0007,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-04,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2024-04,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-04,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-04,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-04,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,29.0,0.0,True,True,False
+2024-04,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2024-04,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-04,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,23.2,0.0,True,True,False
+2024-04,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2024-04,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,79.0,0.0,True,True,False
+2024-04,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,29.0,0.0,True,True,False
+2024-04,S00087,C0087,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-04,S00100,C0100,Pro,annual,Mid-Market,Organic,79.0,79.0,79.0,0.0,True,True,False
+2024-04,S00104,C0104,Pro,annual,Startup,Referral,79.0,0.0,0.0,79.0,False,False,True
+2024-04,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-04,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,71.1,0.0,True,True,False
+2024-04,S00120,C0120,Pro,annual,Mid-Market,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-04,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-04,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2024-04,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-04,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-04,S00150,C0150,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-04,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2024-04,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,26.1,0.0,True,True,False
+2024-04,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-04,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-04,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-04,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,29.0,0.0,True,True,False
+2024-05,S00001,C0001,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-05,S00007,C0007,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-05,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,23.2,0.0,True,True,False
+2024-05,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2024-05,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-05,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,29.0,0.0,True,True,False
+2024-05,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-05,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-05,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-05,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2024-05,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,29.0,0.0,True,True,False
+2024-05,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-05,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2024-05,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2024-05,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,79.0,0.0,True,True,False
+2024-05,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-05,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-05,S00087,C0087,Basic,monthly,SMB,Paid Search,29.0,0.0,0.0,29.0,False,False,True
+2024-05,S00100,C0100,Pro,annual,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-05,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,149.0,0.0,True,True,False
+2024-05,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-05,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2024-05,S00120,C0120,Pro,annual,Mid-Market,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-05,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-05,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2024-05,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-05,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,29.0,0.0,True,True,False
+2024-05,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-05,S00150,C0150,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-05,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2024-05,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2024-05,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-05,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-05,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-05,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-06,S00001,C0001,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-06,S00007,C0007,Basic,monthly,Startup,Paid Search,29.0,0.0,0.0,29.0,False,False,True
+2024-06,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2024-06,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2024-06,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-06,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-06,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,79.0,0.0,True,True,False
+2024-06,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-06,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-06,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-06,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2024-06,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-06,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-06,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2024-06,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2024-06,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-06,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-06,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,79.0,0.0,True,True,False
+2024-06,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-06,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,23.2,0.0,True,True,False
+2024-06,S00100,C0100,Pro,annual,Mid-Market,Organic,79.0,0.0,0.0,79.0,False,False,True
+2024-06,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2024-06,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-06,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2024-06,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,79.0,0.0,True,True,False
+2024-06,S00120,C0120,Pro,annual,Mid-Market,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-06,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-06,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2024-06,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-06,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-06,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-06,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,26.1,0.0,True,True,False
+2024-06,S00150,C0150,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-06,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2024-06,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2024-06,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-06,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-06,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-06,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-07,S00001,C0001,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-07,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2024-07,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2024-07,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-07,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-07,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-07,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-07,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-07,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,29.0,0.0,True,True,False
+2024-07,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-07,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2024-07,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-07,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-07,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2024-07,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2024-07,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-07,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-07,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-07,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-07,S00096,C0096,Basic,monthly,SMB,Referral,26.1,26.1,26.1,0.0,True,True,False
+2024-07,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2024-07,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2024-07,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,23.2,0.0,True,True,False
+2024-07,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-07,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2024-07,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-07,S00120,C0120,Pro,annual,Mid-Market,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-07,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-07,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2024-07,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-07,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-07,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,79.0,0.0,True,True,False
+2024-07,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-07,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2024-07,S00150,C0150,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-07,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,23.2,0.0,True,True,False
+2024-07,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,134.1,0.0,True,True,False
+2024-07,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2024-07,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2024-07,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-07,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-07,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-07,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-08,S00001,C0001,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-08,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2024-08,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2024-08,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-08,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-08,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-08,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-08,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-08,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-08,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-08,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2024-08,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-08,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-08,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2024-08,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,79.0,0.0,True,True,False
+2024-08,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2024-08,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-08,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-08,S00077,C0077,Basic,monthly,Mid-Market,Referral,23.2,23.2,23.2,0.0,True,True,False
+2024-08,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-08,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-08,S00088,C0088,Basic,monthly,SMB,Social,23.2,23.2,23.2,0.0,True,True,False
+2024-08,S00096,C0096,Basic,monthly,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2024-08,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2024-08,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2024-08,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-08,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-08,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2024-08,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-08,S00120,C0120,Pro,annual,Mid-Market,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-08,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-08,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2024-08,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,79.0,0.0,True,True,False
+2024-08,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-08,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,29.0,0.0,True,True,False
+2024-08,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-08,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-08,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-08,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2024-08,S00150,C0150,Pro,monthly,Mid-Market,Organic,71.1,0.0,0.0,71.1,False,False,True
+2024-08,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-08,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-08,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2024-08,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,29.0,0.0,True,True,False
+2024-08,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2024-08,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,134.1,0.0,True,True,False
+2024-08,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-08,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-08,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-08,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-09,S00001,C0001,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-09,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2024-09,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2024-09,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-09,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,149.0,0.0,True,True,False
+2024-09,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-09,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-09,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-09,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-09,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-09,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-09,S00044,C0044,Pro,annual,SMB,Organic,71.1,71.1,71.1,0.0,True,True,False
+2024-09,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2024-09,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-09,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,79.0,0.0,True,True,False
+2024-09,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-09,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2024-09,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,79.0,0.0,True,True,False
+2024-09,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-09,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,149.0,0.0,True,True,False
+2024-09,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2024-09,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-09,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-09,S00077,C0077,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-09,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-09,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-09,S00088,C0088,Basic,monthly,SMB,Social,23.2,23.2,0.0,0.0,True,False,False
+2024-09,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,79.0,0.0,True,True,False
+2024-09,S00096,C0096,Basic,monthly,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2024-09,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2024-09,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2024-09,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-09,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-09,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2024-09,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-09,S00120,C0120,Pro,annual,Mid-Market,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-09,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-09,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2024-09,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-09,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-09,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-09,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-09,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-09,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-09,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2024-09,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-09,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-09,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2024-09,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2024-09,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2024-09,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2024-09,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-09,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-09,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-09,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-10,S00001,C0001,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-10,S00005,C0005,Pro,monthly,SMB,Organic,79.0,79.0,79.0,0.0,True,True,False
+2024-10,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2024-10,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2024-10,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-10,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2024-10,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-10,S00027,C0027,Basic,monthly,Mid-Market,Referral,23.2,23.2,23.2,0.0,True,True,False
+2024-10,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-10,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-10,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-10,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-10,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-10,S00044,C0044,Pro,annual,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-10,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2024-10,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-10,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-10,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-10,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2024-10,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-10,S00065,C0065,Basic,monthly,Startup,Organic,29.0,29.0,29.0,0.0,True,True,False
+2024-10,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-10,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,0.0,0.0,True,False,False
+2024-10,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2024-10,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-10,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-10,S00077,C0077,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-10,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-10,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-10,S00088,C0088,Basic,monthly,SMB,Social,23.2,23.2,0.0,0.0,True,False,False
+2024-10,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-10,S00096,C0096,Basic,monthly,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2024-10,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2024-10,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2024-10,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-10,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-10,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2024-10,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-10,S00120,C0120,Pro,annual,Mid-Market,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-10,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-10,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2024-10,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-10,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-10,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-10,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-10,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-10,S00144,C0144,Basic,monthly,Mid-Market,Paid Search,29.0,29.0,29.0,0.0,True,True,False
+2024-10,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-10,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2024-10,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-10,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-10,S00155,C0155,Pro,monthly,SMB,Paid Search,71.1,71.1,71.1,0.0,True,True,False
+2024-10,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2024-10,S00163,C0163,Basic,monthly,SMB,Paid Search,29.0,29.0,29.0,0.0,True,True,False
+2024-10,S00164,C0164,Pro,monthly,Mid-Market,Organic,71.1,71.1,71.1,0.0,True,True,False
+2024-10,S00165,C0165,Basic,monthly,Startup,Organic,29.0,29.0,29.0,0.0,True,True,False
+2024-10,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2024-10,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2024-10,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2024-10,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-10,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-10,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-10,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00001,C0001,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00004,C0004,Basic,annual,SMB,Paid Search,29.0,29.0,29.0,0.0,True,True,False
+2024-11,S00005,C0005,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2024-11,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00020,C0020,Basic,annual,Startup,Social,26.1,26.1,26.1,0.0,True,True,False
+2024-11,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2024-11,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00027,C0027,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-11,S00030,C0030,Basic,monthly,SMB,Paid Search,29.0,29.0,29.0,0.0,True,True,False
+2024-11,S00031,C0031,Pro,monthly,SMB,Paid Search,79.0,79.0,79.0,0.0,True,True,False
+2024-11,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-11,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-11,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00044,C0044,Pro,annual,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-11,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2024-11,S00047,C0047,Pro,monthly,SMB,Social,79.0,79.0,79.0,0.0,True,True,False
+2024-11,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00054,C0054,Pro,monthly,SMB,Paid Search,63.2,63.2,63.2,0.0,True,True,False
+2024-11,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-11,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2024-11,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00065,C0065,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,0.0,0.0,True,False,False
+2024-11,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2024-11,S00070,C0070,Pro,monthly,Mid-Market,Referral,71.1,71.1,71.1,0.0,True,True,False
+2024-11,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00073,C0073,Pro,annual,Mid-Market,Organic,71.1,71.1,71.1,0.0,True,True,False
+2024-11,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00076,C0076,Pro,monthly,SMB,Paid Search,71.1,71.1,71.1,0.0,True,True,False
+2024-11,S00077,C0077,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-11,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00082,C0082,Basic,monthly,Startup,Paid Search,23.2,23.2,23.2,0.0,True,True,False
+2024-11,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00088,C0088,Basic,monthly,SMB,Social,23.2,23.2,0.0,0.0,True,False,False
+2024-11,S00091,C0091,Pro,monthly,Mid-Market,Social,79.0,79.0,79.0,0.0,True,True,False
+2024-11,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00096,C0096,Basic,monthly,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2024-11,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2024-11,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2024-11,S00109,C0109,Pro,monthly,SMB,Organic,71.1,71.1,71.1,0.0,True,True,False
+2024-11,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-11,S00114,C0114,Pro,monthly,SMB,Organic,79.0,79.0,79.0,0.0,True,True,False
+2024-11,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2024-11,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00120,C0120,Pro,annual,Mid-Market,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00121,C0121,Basic,monthly,SMB,Referral,26.1,26.1,26.1,0.0,True,True,False
+2024-11,S00124,C0124,Basic,monthly,SMB,Referral,29.0,29.0,29.0,0.0,True,True,False
+2024-11,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-11,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00140,C0140,Business,monthly,Mid-Market,Organic,149.0,149.0,149.0,0.0,True,True,False
+2024-11,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00144,C0144,Basic,monthly,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-11,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2024-11,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-11,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-11,S00155,C0155,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2024-11,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2024-11,S00163,C0163,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00164,C0164,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-11,S00165,C0165,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2024-11,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2024-11,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-11,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-11,S00176,C0176,Pro,monthly,SMB,Organic,79.0,79.0,79.0,0.0,True,True,False
+2024-11,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00001,C0001,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00004,C0004,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00005,C0005,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2024-12,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00017,C0017,Pro,monthly,Startup,Paid Search,79.0,79.0,79.0,0.0,True,True,False
+2024-12,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00020,C0020,Basic,annual,Startup,Social,26.1,26.1,0.0,0.0,True,False,False
+2024-12,S00021,C0021,Basic,monthly,Mid-Market,Paid Search,23.2,23.2,23.2,0.0,True,True,False
+2024-12,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2024-12,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00027,C0027,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-12,S00030,C0030,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00031,C0031,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-12,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-12,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00044,C0044,Pro,annual,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-12,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2024-12,S00047,C0047,Pro,monthly,SMB,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00054,C0054,Pro,monthly,SMB,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2024-12,S00055,C0055,Business,monthly,Mid-Market,Paid Search,134.1,134.1,134.1,0.0,True,True,False
+2024-12,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-12,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2024-12,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00065,C0065,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,0.0,0.0,True,False,False
+2024-12,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2024-12,S00070,C0070,Pro,monthly,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2024-12,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00073,C0073,Pro,annual,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-12,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00076,C0076,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2024-12,S00077,C0077,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-12,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00082,C0082,Basic,monthly,Startup,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2024-12,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00088,C0088,Basic,monthly,SMB,Social,23.2,23.2,0.0,0.0,True,False,False
+2024-12,S00091,C0091,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00096,C0096,Basic,monthly,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2024-12,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2024-12,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2024-12,S00109,C0109,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-12,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-12,S00114,C0114,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00115,C0115,Basic,annual,SMB,Organic,26.1,26.1,26.1,0.0,True,True,False
+2024-12,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2024-12,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00120,C0120,Pro,annual,Mid-Market,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00121,C0121,Basic,monthly,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2024-12,S00124,C0124,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-12,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00140,C0140,Business,monthly,Mid-Market,Organic,149.0,149.0,0.0,0.0,True,False,False
+2024-12,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00144,C0144,Basic,monthly,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2024-12,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2024-12,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2024-12,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2024-12,S00155,C0155,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2024-12,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2024-12,S00159,C0159,Pro,monthly,Startup,Paid Search,63.2,63.2,63.2,0.0,True,True,False
+2024-12,S00163,C0163,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00164,C0164,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2024-12,S00165,C0165,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2024-12,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2024-12,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00176,C0176,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2024-12,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2024-12,S00180,C0180,Basic,monthly,SMB,Organic,29.0,29.0,29.0,0.0,True,True,False
+2025-01,S00001,C0001,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00004,C0004,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00005,C0005,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-01,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00011,C0011,Pro,monthly,Startup,Social,79.0,79.0,79.0,0.0,True,True,False
+2025-01,S00017,C0017,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00020,C0020,Basic,annual,Startup,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-01,S00021,C0021,Basic,monthly,Mid-Market,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-01,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-01,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00027,C0027,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-01,S00029,C0029,Basic,monthly,SMB,Paid Search,29.0,29.0,29.0,0.0,True,True,False
+2025-01,S00030,C0030,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00031,C0031,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-01,S00034,C0034,Pro,monthly,SMB,Paid Search,79.0,79.0,79.0,0.0,True,True,False
+2025-01,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-01,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00044,C0044,Pro,annual,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-01,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-01,S00047,C0047,Pro,monthly,SMB,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00054,C0054,Pro,monthly,SMB,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-01,S00055,C0055,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-01,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-01,S00057,C0057,Pro,monthly,Mid-Market,Organic,79.0,79.0,79.0,0.0,True,True,False
+2025-01,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-01,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00065,C0065,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,0.0,0.0,True,False,False
+2025-01,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2025-01,S00070,C0070,Pro,monthly,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-01,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00073,C0073,Pro,annual,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-01,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00076,C0076,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-01,S00077,C0077,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-01,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00079,C0079,Basic,monthly,SMB,Organic,26.1,26.1,26.1,0.0,True,True,False
+2025-01,S00082,C0082,Basic,monthly,Startup,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-01,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00088,C0088,Basic,monthly,SMB,Social,23.2,0.0,0.0,23.2,False,False,True
+2025-01,S00091,C0091,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00096,C0096,Basic,monthly,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-01,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-01,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-01,S00109,C0109,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-01,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-01,S00113,C0113,Business,monthly,SMB,Paid Search,149.0,149.0,149.0,0.0,True,True,False
+2025-01,S00114,C0114,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00115,C0115,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-01,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-01,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00120,C0120,Pro,annual,Mid-Market,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00121,C0121,Basic,monthly,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-01,S00124,C0124,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00126,C0126,Business,monthly,SMB,Referral,134.1,134.1,134.1,0.0,True,True,False
+2025-01,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00131,C0131,Pro,monthly,Startup,Organic,79.0,79.0,79.0,0.0,True,True,False
+2025-01,S00132,C0132,Basic,annual,Mid-Market,Paid Search,29.0,29.0,29.0,0.0,True,True,False
+2025-01,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00134,C0134,Pro,monthly,Startup,Social,79.0,79.0,79.0,0.0,True,True,False
+2025-01,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-01,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00140,C0140,Business,monthly,Mid-Market,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-01,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00144,C0144,Basic,monthly,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-01,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-01,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-01,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-01,S00155,C0155,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-01,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-01,S00158,C0158,Business,monthly,Mid-Market,Paid Search,149.0,149.0,149.0,0.0,True,True,False
+2025-01,S00159,C0159,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-01,S00163,C0163,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00164,C0164,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-01,S00165,C0165,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-01,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-01,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00176,C0176,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-01,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-01,S00180,C0180,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00001,C0001,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00004,C0004,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00005,C0005,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-02,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00011,C0011,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00017,C0017,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00020,C0020,Basic,annual,Startup,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-02,S00021,C0021,Basic,monthly,Mid-Market,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-02,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-02,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00027,C0027,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-02,S00029,C0029,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00030,C0030,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00031,C0031,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-02,S00034,C0034,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-02,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00044,C0044,Pro,annual,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-02,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-02,S00047,C0047,Pro,monthly,SMB,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00054,C0054,Pro,monthly,SMB,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-02,S00055,C0055,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-02,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-02,S00057,C0057,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-02,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00065,C0065,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,0.0,0.0,True,False,False
+2025-02,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2025-02,S00070,C0070,Pro,monthly,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-02,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00073,C0073,Pro,annual,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-02,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00076,C0076,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-02,S00077,C0077,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-02,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00079,C0079,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-02,S00082,C0082,Basic,monthly,Startup,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-02,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00091,C0091,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00096,C0096,Basic,monthly,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-02,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-02,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-02,S00109,C0109,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-02,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-02,S00113,C0113,Business,monthly,SMB,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-02,S00114,C0114,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00115,C0115,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-02,S00116,C0116,Pro,monthly,Mid-Market,Organic,79.0,79.0,79.0,0.0,True,True,False
+2025-02,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-02,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00120,C0120,Pro,annual,Mid-Market,Paid Search,79.0,0.0,0.0,79.0,False,False,True
+2025-02,S00121,C0121,Basic,monthly,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-02,S00124,C0124,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00126,C0126,Business,monthly,SMB,Referral,134.1,134.1,0.0,0.0,True,False,False
+2025-02,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00129,C0129,Business,monthly,SMB,Social,149.0,149.0,149.0,0.0,True,True,False
+2025-02,S00131,C0131,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00132,C0132,Basic,annual,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00134,C0134,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00137,C0137,Basic,monthly,Startup,Organic,23.2,23.2,23.2,0.0,True,True,False
+2025-02,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-02,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00140,C0140,Business,monthly,Mid-Market,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-02,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00144,C0144,Basic,monthly,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-02,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-02,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-02,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-02,S00155,C0155,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-02,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-02,S00158,C0158,Business,monthly,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-02,S00159,C0159,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-02,S00163,C0163,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00164,C0164,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-02,S00165,C0165,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-02,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-02,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00176,C0176,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-02,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-02,S00180,C0180,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00001,C0001,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00004,C0004,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00005,C0005,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-03,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00011,C0011,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00017,C0017,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00020,C0020,Basic,annual,Startup,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-03,S00021,C0021,Basic,monthly,Mid-Market,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-03,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-03,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00026,C0026,Business,monthly,Mid-Market,Social,149.0,149.0,149.0,0.0,True,True,False
+2025-03,S00027,C0027,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-03,S00029,C0029,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00030,C0030,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00031,C0031,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-03,S00034,C0034,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-03,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00040,C0040,Basic,monthly,Startup,Paid Search,29.0,29.0,29.0,0.0,True,True,False
+2025-03,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00044,C0044,Pro,annual,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-03,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-03,S00047,C0047,Pro,monthly,SMB,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00054,C0054,Pro,monthly,SMB,Paid Search,63.2,0.0,0.0,63.2,False,False,True
+2025-03,S00055,C0055,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-03,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-03,S00057,C0057,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-03,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00065,C0065,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,0.0,0.0,True,False,False
+2025-03,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2025-03,S00070,C0070,Pro,monthly,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-03,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00073,C0073,Pro,annual,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-03,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00076,C0076,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-03,S00077,C0077,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-03,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00079,C0079,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-03,S00082,C0082,Basic,monthly,Startup,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-03,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00085,C0085,Pro,monthly,SMB,Organic,79.0,79.0,79.0,0.0,True,True,False
+2025-03,S00091,C0091,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00096,C0096,Basic,monthly,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-03,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-03,S00099,C0099,Basic,monthly,Startup,Referral,26.1,26.1,26.1,0.0,True,True,False
+2025-03,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-03,S00109,C0109,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-03,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-03,S00113,C0113,Business,monthly,SMB,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-03,S00114,C0114,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00115,C0115,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-03,S00116,C0116,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-03,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00121,C0121,Basic,monthly,SMB,Referral,26.1,0.0,0.0,26.1,False,False,True
+2025-03,S00124,C0124,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00126,C0126,Business,monthly,SMB,Referral,134.1,134.1,0.0,0.0,True,False,False
+2025-03,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00129,C0129,Business,monthly,SMB,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-03,S00130,C0130,Pro,monthly,SMB,Paid Search,79.0,79.0,79.0,0.0,True,True,False
+2025-03,S00131,C0131,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00132,C0132,Basic,annual,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00134,C0134,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00137,C0137,Basic,monthly,Startup,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-03,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-03,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00140,C0140,Business,monthly,Mid-Market,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-03,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00144,C0144,Basic,monthly,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-03,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-03,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-03,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-03,S00155,C0155,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-03,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-03,S00158,C0158,Business,monthly,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-03,S00159,C0159,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-03,S00163,C0163,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00164,C0164,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-03,S00165,C0165,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-03,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-03,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00176,C0176,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-03,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-03,S00180,C0180,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00001,C0001,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00003,C0003,Pro,monthly,Startup,Paid Search,63.2,63.2,63.2,0.0,True,True,False
+2025-04,S00004,C0004,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00005,C0005,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-04,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00011,C0011,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00017,C0017,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00020,C0020,Basic,annual,Startup,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-04,S00021,C0021,Basic,monthly,Mid-Market,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-04,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-04,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00026,C0026,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-04,S00027,C0027,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-04,S00029,C0029,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00030,C0030,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00031,C0031,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-04,S00034,C0034,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-04,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00040,C0040,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00044,C0044,Pro,annual,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-04,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-04,S00047,C0047,Pro,monthly,SMB,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00049,C0049,Pro,annual,Startup,Referral,79.0,79.0,79.0,0.0,True,True,False
+2025-04,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00055,C0055,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-04,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-04,S00057,C0057,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-04,S00060,C0060,Basic,monthly,Startup,Organic,26.1,26.1,26.1,0.0,True,True,False
+2025-04,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00065,C0065,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,0.0,0.0,True,False,False
+2025-04,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2025-04,S00070,C0070,Pro,monthly,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-04,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00073,C0073,Pro,annual,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-04,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00075,C0075,Pro,monthly,SMB,Paid Search,79.0,79.0,79.0,0.0,True,True,False
+2025-04,S00076,C0076,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-04,S00077,C0077,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-04,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00079,C0079,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-04,S00080,C0080,Pro,monthly,Startup,Social,63.2,63.2,63.2,0.0,True,True,False
+2025-04,S00082,C0082,Basic,monthly,Startup,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-04,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00085,C0085,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00091,C0091,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00096,C0096,Basic,monthly,SMB,Referral,26.1,0.0,0.0,26.1,False,False,True
+2025-04,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-04,S00098,C0098,Basic,annual,SMB,Organic,26.1,26.1,26.1,0.0,True,True,False
+2025-04,S00099,C0099,Basic,monthly,Startup,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-04,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-04,S00108,C0108,Basic,monthly,SMB,Social,26.1,26.1,26.1,0.0,True,True,False
+2025-04,S00109,C0109,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-04,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-04,S00113,C0113,Business,monthly,SMB,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-04,S00114,C0114,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00115,C0115,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-04,S00116,C0116,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-04,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00122,C0122,Pro,monthly,Startup,Paid Search,79.0,79.0,79.0,0.0,True,True,False
+2025-04,S00123,C0123,Basic,monthly,SMB,Organic,29.0,29.0,29.0,0.0,True,True,False
+2025-04,S00124,C0124,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00126,C0126,Business,monthly,SMB,Referral,134.1,134.1,0.0,0.0,True,False,False
+2025-04,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00129,C0129,Business,monthly,SMB,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-04,S00130,C0130,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00131,C0131,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00132,C0132,Basic,annual,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00134,C0134,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00137,C0137,Basic,monthly,Startup,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-04,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-04,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00140,C0140,Business,monthly,Mid-Market,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-04,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00144,C0144,Basic,monthly,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-04,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-04,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-04,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-04,S00155,C0155,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-04,S00156,C0156,Business,monthly,Mid-Market,Social,149.0,149.0,149.0,0.0,True,True,False
+2025-04,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-04,S00158,C0158,Business,monthly,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-04,S00159,C0159,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-04,S00162,C0162,Basic,monthly,SMB,Social,29.0,29.0,29.0,0.0,True,True,False
+2025-04,S00163,C0163,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00164,C0164,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-04,S00165,C0165,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-04,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-04,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00176,C0176,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-04,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-04,S00180,C0180,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00001,C0001,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00003,C0003,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-05,S00004,C0004,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00005,C0005,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00008,C0008,Basic,monthly,SMB,Organic,29.0,29.0,29.0,0.0,True,True,False
+2025-05,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-05,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00011,C0011,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00013,C0013,Basic,monthly,Startup,Organic,29.0,29.0,29.0,0.0,True,True,False
+2025-05,S00015,C0015,Pro,annual,SMB,Referral,79.0,79.0,79.0,0.0,True,True,False
+2025-05,S00017,C0017,Pro,monthly,Startup,Paid Search,79.0,0.0,0.0,79.0,False,False,True
+2025-05,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00020,C0020,Basic,annual,Startup,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-05,S00021,C0021,Basic,monthly,Mid-Market,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-05,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-05,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00026,C0026,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-05,S00027,C0027,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-05,S00029,C0029,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00030,C0030,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00031,C0031,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-05,S00034,C0034,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-05,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00040,C0040,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00043,C0043,Pro,annual,Startup,Paid Search,79.0,79.0,79.0,0.0,True,True,False
+2025-05,S00044,C0044,Pro,annual,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-05,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-05,S00047,C0047,Pro,monthly,SMB,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00049,C0049,Pro,annual,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00055,C0055,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-05,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-05,S00057,C0057,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-05,S00060,C0060,Basic,monthly,Startup,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-05,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00065,C0065,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,0.0,0.0,True,False,False
+2025-05,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2025-05,S00070,C0070,Pro,monthly,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-05,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00073,C0073,Pro,annual,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-05,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00075,C0075,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00076,C0076,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-05,S00077,C0077,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-05,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00079,C0079,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-05,S00080,C0080,Pro,monthly,Startup,Social,63.2,63.2,0.0,0.0,True,False,False
+2025-05,S00082,C0082,Basic,monthly,Startup,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-05,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00085,C0085,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00086,C0086,Business,monthly,SMB,Organic,149.0,149.0,149.0,0.0,True,True,False
+2025-05,S00091,C0091,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-05,S00098,C0098,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-05,S00099,C0099,Basic,monthly,Startup,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-05,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-05,S00108,C0108,Basic,monthly,SMB,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-05,S00109,C0109,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-05,S00110,C0110,Basic,monthly,SMB,Organic,23.2,23.2,23.2,0.0,True,True,False
+2025-05,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-05,S00113,C0113,Business,monthly,SMB,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-05,S00114,C0114,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00115,C0115,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-05,S00116,C0116,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-05,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00122,C0122,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00123,C0123,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00124,C0124,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00126,C0126,Business,monthly,SMB,Referral,134.1,134.1,0.0,0.0,True,False,False
+2025-05,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00129,C0129,Business,monthly,SMB,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-05,S00130,C0130,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00131,C0131,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00132,C0132,Basic,annual,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00134,C0134,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00137,C0137,Basic,monthly,Startup,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-05,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-05,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00140,C0140,Business,monthly,Mid-Market,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-05,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00144,C0144,Basic,monthly,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-05,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-05,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-05,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-05,S00155,C0155,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-05,S00156,C0156,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-05,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-05,S00158,C0158,Business,monthly,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-05,S00159,C0159,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-05,S00162,C0162,Basic,monthly,SMB,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00163,C0163,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00164,C0164,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-05,S00165,C0165,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-05,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-05,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00174,C0174,Pro,monthly,Startup,Organic,79.0,79.0,79.0,0.0,True,True,False
+2025-05,S00175,C0175,Business,annual,Startup,Social,119.2,119.2,119.2,0.0,True,True,False
+2025-05,S00176,C0176,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-05,S00177,C0177,Pro,monthly,Mid-Market,Organic,71.1,71.1,71.1,0.0,True,True,False
+2025-05,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-05,S00180,C0180,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00001,C0001,Basic,annual,Startup,Organic,29.0,0.0,0.0,29.0,False,False,True
+2025-06,S00002,C0002,Basic,monthly,Startup,Referral,29.0,29.0,29.0,0.0,True,True,False
+2025-06,S00003,C0003,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-06,S00004,C0004,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00005,C0005,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00008,C0008,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-06,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00011,C0011,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00013,C0013,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00014,C0014,Pro,monthly,Startup,Social,79.0,79.0,79.0,0.0,True,True,False
+2025-06,S00015,C0015,Pro,annual,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00020,C0020,Basic,annual,Startup,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-06,S00021,C0021,Basic,monthly,Mid-Market,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-06,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-06,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00026,C0026,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-06,S00027,C0027,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-06,S00029,C0029,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00030,C0030,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00031,C0031,Pro,monthly,SMB,Paid Search,79.0,0.0,0.0,79.0,False,False,True
+2025-06,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-06,S00034,C0034,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-06,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00040,C0040,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00042,C0042,Business,monthly,SMB,Social,134.1,134.1,134.1,0.0,True,True,False
+2025-06,S00043,C0043,Pro,annual,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00044,C0044,Pro,annual,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-06,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-06,S00047,C0047,Pro,monthly,SMB,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00049,C0049,Pro,annual,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00050,C0050,Basic,monthly,Mid-Market,Organic,29.0,29.0,29.0,0.0,True,True,False
+2025-06,S00051,C0051,Business,annual,Mid-Market,Paid Search,149.0,149.0,149.0,0.0,True,True,False
+2025-06,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00055,C0055,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-06,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-06,S00057,C0057,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-06,S00059,C0059,Basic,monthly,SMB,Paid Search,29.0,29.0,29.0,0.0,True,True,False
+2025-06,S00060,C0060,Basic,monthly,Startup,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-06,S00062,C0062,Basic,monthly,Startup,Social,29.0,29.0,29.0,0.0,True,True,False
+2025-06,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00065,C0065,Basic,monthly,Startup,Organic,29.0,0.0,0.0,29.0,False,False,True
+2025-06,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,0.0,0.0,True,False,False
+2025-06,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2025-06,S00070,C0070,Pro,monthly,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-06,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00073,C0073,Pro,annual,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-06,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00075,C0075,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00076,C0076,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-06,S00077,C0077,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-06,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00079,C0079,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-06,S00080,C0080,Pro,monthly,Startup,Social,63.2,63.2,0.0,0.0,True,False,False
+2025-06,S00082,C0082,Basic,monthly,Startup,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-06,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00085,C0085,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00086,C0086,Business,monthly,SMB,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-06,S00089,C0089,Pro,monthly,SMB,Social,79.0,79.0,79.0,0.0,True,True,False
+2025-06,S00091,C0091,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-06,S00098,C0098,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-06,S00099,C0099,Basic,monthly,Startup,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-06,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-06,S00108,C0108,Basic,monthly,SMB,Social,26.1,0.0,0.0,26.1,False,False,True
+2025-06,S00109,C0109,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-06,S00110,C0110,Basic,monthly,SMB,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-06,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-06,S00113,C0113,Business,monthly,SMB,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-06,S00114,C0114,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00115,C0115,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-06,S00116,C0116,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-06,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00122,C0122,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00123,C0123,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00124,C0124,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00126,C0126,Business,monthly,SMB,Referral,134.1,134.1,0.0,0.0,True,False,False
+2025-06,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00128,C0128,Business,annual,Startup,Organic,134.1,134.1,134.1,0.0,True,True,False
+2025-06,S00129,C0129,Business,monthly,SMB,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-06,S00130,C0130,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00131,C0131,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00132,C0132,Basic,annual,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00134,C0134,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00137,C0137,Basic,monthly,Startup,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-06,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-06,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00140,C0140,Business,monthly,Mid-Market,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-06,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00144,C0144,Basic,monthly,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-06,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-06,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-06,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-06,S00155,C0155,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-06,S00156,C0156,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-06,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-06,S00158,C0158,Business,monthly,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-06,S00159,C0159,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-06,S00162,C0162,Basic,monthly,SMB,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00163,C0163,Basic,monthly,SMB,Paid Search,29.0,0.0,0.0,29.0,False,False,True
+2025-06,S00164,C0164,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-06,S00165,C0165,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-06,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-06,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00173,C0173,Business,monthly,SMB,Organic,119.2,119.2,119.2,0.0,True,True,False
+2025-06,S00174,C0174,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00175,C0175,Business,annual,Startup,Social,119.2,119.2,0.0,0.0,True,False,False
+2025-06,S00176,C0176,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-06,S00177,C0177,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-06,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-06,S00180,C0180,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00002,C0002,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00003,C0003,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-07,S00004,C0004,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00005,C0005,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00008,C0008,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-07,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00011,C0011,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00013,C0013,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00014,C0014,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00015,C0015,Pro,annual,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00016,C0016,Pro,monthly,SMB,Referral,63.2,63.2,63.2,0.0,True,True,False
+2025-07,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00020,C0020,Basic,annual,Startup,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-07,S00021,C0021,Basic,monthly,Mid-Market,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-07,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-07,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00025,C0025,Basic,monthly,Mid-Market,Organic,29.0,29.0,29.0,0.0,True,True,False
+2025-07,S00026,C0026,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-07,S00027,C0027,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-07,S00028,C0028,Basic,monthly,Mid-Market,Referral,29.0,29.0,29.0,0.0,True,True,False
+2025-07,S00029,C0029,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00030,C0030,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-07,S00034,C0034,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-07,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00040,C0040,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00042,C0042,Business,monthly,SMB,Social,134.1,134.1,0.0,0.0,True,False,False
+2025-07,S00043,C0043,Pro,annual,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00044,C0044,Pro,annual,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-07,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-07,S00047,C0047,Pro,monthly,SMB,Social,79.0,0.0,0.0,79.0,False,False,True
+2025-07,S00049,C0049,Pro,annual,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00050,C0050,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00051,C0051,Business,annual,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-07,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00055,C0055,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-07,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-07,S00057,C0057,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-07,S00059,C0059,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00060,C0060,Basic,monthly,Startup,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-07,S00062,C0062,Basic,monthly,Startup,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,0.0,0.0,True,False,False
+2025-07,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2025-07,S00070,C0070,Pro,monthly,Mid-Market,Referral,71.1,0.0,0.0,71.1,False,False,True
+2025-07,S00071,C0071,Basic,annual,Startup,Organic,29.0,29.0,29.0,0.0,True,True,False
+2025-07,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00073,C0073,Pro,annual,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-07,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00075,C0075,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00076,C0076,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-07,S00077,C0077,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-07,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00079,C0079,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-07,S00080,C0080,Pro,monthly,Startup,Social,63.2,63.2,0.0,0.0,True,False,False
+2025-07,S00082,C0082,Basic,monthly,Startup,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-07,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00085,C0085,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00086,C0086,Business,monthly,SMB,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-07,S00089,C0089,Pro,monthly,SMB,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00091,C0091,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00092,C0092,Business,monthly,Startup,Social,149.0,149.0,149.0,0.0,True,True,False
+2025-07,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-07,S00098,C0098,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-07,S00099,C0099,Basic,monthly,Startup,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-07,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-07,S00103,C0103,Basic,monthly,SMB,Organic,29.0,29.0,29.0,0.0,True,True,False
+2025-07,S00105,C0105,Basic,annual,Startup,Organic,29.0,29.0,29.0,0.0,True,True,False
+2025-07,S00106,C0106,Pro,monthly,Startup,Organic,71.1,71.1,71.1,0.0,True,True,False
+2025-07,S00107,C0107,Pro,monthly,Mid-Market,Paid Search,79.0,79.0,79.0,0.0,True,True,False
+2025-07,S00109,C0109,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-07,S00110,C0110,Basic,monthly,SMB,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-07,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-07,S00112,C0112,Business,monthly,Mid-Market,Social,149.0,149.0,149.0,0.0,True,True,False
+2025-07,S00113,C0113,Business,monthly,SMB,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-07,S00114,C0114,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00115,C0115,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-07,S00116,C0116,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-07,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00122,C0122,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00123,C0123,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00124,C0124,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00126,C0126,Business,monthly,SMB,Referral,134.1,134.1,0.0,0.0,True,False,False
+2025-07,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00128,C0128,Business,annual,Startup,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-07,S00129,C0129,Business,monthly,SMB,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-07,S00130,C0130,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00131,C0131,Pro,monthly,Startup,Organic,79.0,0.0,0.0,79.0,False,False,True
+2025-07,S00132,C0132,Basic,annual,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00134,C0134,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00135,C0135,Basic,annual,Mid-Market,Organic,29.0,29.0,29.0,0.0,True,True,False
+2025-07,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00137,C0137,Basic,monthly,Startup,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-07,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-07,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00140,C0140,Business,monthly,Mid-Market,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-07,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00144,C0144,Basic,monthly,Mid-Market,Paid Search,29.0,0.0,0.0,29.0,False,False,True
+2025-07,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-07,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-07,S00149,C0149,Basic,monthly,Startup,Organic,29.0,29.0,29.0,0.0,True,True,False
+2025-07,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-07,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-07,S00155,C0155,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-07,S00156,C0156,Business,monthly,Mid-Market,Social,149.0,0.0,0.0,149.0,False,False,True
+2025-07,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-07,S00158,C0158,Business,monthly,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-07,S00159,C0159,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-07,S00160,C0160,Basic,monthly,Mid-Market,Paid Search,29.0,29.0,29.0,0.0,True,True,False
+2025-07,S00162,C0162,Basic,monthly,SMB,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00164,C0164,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-07,S00165,C0165,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00166,C0166,Basic,monthly,Startup,Referral,29.0,29.0,29.0,0.0,True,True,False
+2025-07,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-07,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-07,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00173,C0173,Business,monthly,SMB,Organic,119.2,119.2,0.0,0.0,True,False,False
+2025-07,S00174,C0174,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00175,C0175,Business,annual,Startup,Social,119.2,119.2,0.0,0.0,True,False,False
+2025-07,S00176,C0176,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-07,S00177,C0177,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-07,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-07,S00180,C0180,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00002,C0002,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00003,C0003,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-08,S00004,C0004,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00005,C0005,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00006,C0006,Basic,monthly,SMB,Paid Search,26.1,26.1,26.1,0.0,True,True,False
+2025-08,S00008,C0008,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-08,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00011,C0011,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00013,C0013,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00014,C0014,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00015,C0015,Pro,annual,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00016,C0016,Pro,monthly,SMB,Referral,63.2,63.2,0.0,0.0,True,False,False
+2025-08,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00019,C0019,Basic,monthly,SMB,Organic,29.0,29.0,29.0,0.0,True,True,False
+2025-08,S00020,C0020,Basic,annual,Startup,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-08,S00021,C0021,Basic,monthly,Mid-Market,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-08,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-08,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00025,C0025,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00026,C0026,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-08,S00027,C0027,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-08,S00028,C0028,Basic,monthly,Mid-Market,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00029,C0029,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00030,C0030,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-08,S00034,C0034,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-08,S00037,C0037,Basic,monthly,SMB,Organic,23.2,23.2,23.2,0.0,True,True,False
+2025-08,S00038,C0038,Basic,annual,SMB,Organic,26.1,26.1,26.1,0.0,True,True,False
+2025-08,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00040,C0040,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00042,C0042,Business,monthly,SMB,Social,134.1,134.1,0.0,0.0,True,False,False
+2025-08,S00043,C0043,Pro,annual,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00044,C0044,Pro,annual,SMB,Organic,71.1,0.0,0.0,71.1,False,False,True
+2025-08,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-08,S00049,C0049,Pro,annual,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00050,C0050,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00051,C0051,Business,annual,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-08,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00055,C0055,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-08,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-08,S00057,C0057,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-08,S00059,C0059,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00060,C0060,Basic,monthly,Startup,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-08,S00062,C0062,Basic,monthly,Startup,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,0.0,0.0,True,False,False
+2025-08,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2025-08,S00071,C0071,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00073,C0073,Pro,annual,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-08,S00074,C0074,Pro,annual,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00075,C0075,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00076,C0076,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-08,S00077,C0077,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-08,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00079,C0079,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-08,S00080,C0080,Pro,monthly,Startup,Social,63.2,63.2,0.0,0.0,True,False,False
+2025-08,S00082,C0082,Basic,monthly,Startup,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-08,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00084,C0084,Basic,monthly,SMB,Social,26.1,26.1,26.1,0.0,True,True,False
+2025-08,S00085,C0085,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00086,C0086,Business,monthly,SMB,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-08,S00089,C0089,Pro,monthly,SMB,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00090,C0090,Pro,annual,SMB,Referral,79.0,79.0,79.0,0.0,True,True,False
+2025-08,S00091,C0091,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00092,C0092,Business,monthly,Startup,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-08,S00093,C0093,Pro,annual,Startup,Paid Search,63.2,63.2,63.2,0.0,True,True,False
+2025-08,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-08,S00098,C0098,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-08,S00099,C0099,Basic,monthly,Startup,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-08,S00101,C0101,Business,monthly,SMB,Social,149.0,149.0,149.0,0.0,True,True,False
+2025-08,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-08,S00103,C0103,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00105,C0105,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00106,C0106,Pro,monthly,Startup,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-08,S00107,C0107,Pro,monthly,Mid-Market,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00109,C0109,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-08,S00110,C0110,Basic,monthly,SMB,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-08,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-08,S00112,C0112,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-08,S00113,C0113,Business,monthly,SMB,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-08,S00114,C0114,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00115,C0115,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-08,S00116,C0116,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-08,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00122,C0122,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00123,C0123,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00124,C0124,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00125,C0125,Basic,monthly,Startup,Referral,29.0,29.0,29.0,0.0,True,True,False
+2025-08,S00126,C0126,Business,monthly,SMB,Referral,134.1,134.1,0.0,0.0,True,False,False
+2025-08,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00128,C0128,Business,annual,Startup,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-08,S00129,C0129,Business,monthly,SMB,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-08,S00130,C0130,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00132,C0132,Basic,annual,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00134,C0134,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00135,C0135,Basic,annual,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00137,C0137,Basic,monthly,Startup,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-08,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-08,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00140,C0140,Business,monthly,Mid-Market,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-08,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00146,C0146,Pro,monthly,Startup,Referral,79.0,79.0,79.0,0.0,True,True,False
+2025-08,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-08,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-08,S00149,C0149,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00151,C0151,Basic,monthly,SMB,Referral,23.2,23.2,23.2,0.0,True,True,False
+2025-08,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-08,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-08,S00155,C0155,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-08,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-08,S00158,C0158,Business,monthly,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-08,S00159,C0159,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-08,S00160,C0160,Basic,monthly,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00162,C0162,Basic,monthly,SMB,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00164,C0164,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-08,S00165,C0165,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00166,C0166,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-08,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-08,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00173,C0173,Business,monthly,SMB,Organic,119.2,119.2,0.0,0.0,True,False,False
+2025-08,S00174,C0174,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00175,C0175,Business,annual,Startup,Social,119.2,119.2,0.0,0.0,True,False,False
+2025-08,S00176,C0176,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-08,S00177,C0177,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-08,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-08,S00180,C0180,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00002,C0002,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00003,C0003,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-09,S00004,C0004,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00005,C0005,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00006,C0006,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-09,S00008,C0008,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-09,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00011,C0011,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00013,C0013,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00014,C0014,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00015,C0015,Pro,annual,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00016,C0016,Pro,monthly,SMB,Referral,63.2,63.2,0.0,0.0,True,False,False
+2025-09,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00019,C0019,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00020,C0020,Basic,annual,Startup,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-09,S00021,C0021,Basic,monthly,Mid-Market,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-09,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-09,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00025,C0025,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00026,C0026,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-09,S00027,C0027,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-09,S00028,C0028,Basic,monthly,Mid-Market,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00029,C0029,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00030,C0030,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-09,S00034,C0034,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00035,C0035,Pro,monthly,Mid-Market,Organic,71.1,71.1,71.1,0.0,True,True,False
+2025-09,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-09,S00037,C0037,Basic,monthly,SMB,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-09,S00038,C0038,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-09,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00040,C0040,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00042,C0042,Business,monthly,SMB,Social,134.1,134.1,0.0,0.0,True,False,False
+2025-09,S00043,C0043,Pro,annual,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-09,S00048,C0048,Pro,monthly,SMB,Paid Search,79.0,79.0,79.0,0.0,True,True,False
+2025-09,S00049,C0049,Pro,annual,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00050,C0050,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00051,C0051,Business,annual,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-09,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00055,C0055,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-09,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-09,S00057,C0057,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-09,S00059,C0059,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00060,C0060,Basic,monthly,Startup,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-09,S00062,C0062,Basic,monthly,Startup,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00067,C0067,Business,monthly,Startup,Organic,149.0,149.0,149.0,0.0,True,True,False
+2025-09,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,0.0,0.0,True,False,False
+2025-09,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2025-09,S00071,C0071,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00073,C0073,Pro,annual,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-09,S00074,C0074,Pro,annual,SMB,Organic,79.0,0.0,0.0,79.0,False,False,True
+2025-09,S00075,C0075,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00076,C0076,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-09,S00077,C0077,Basic,monthly,Mid-Market,Referral,23.2,0.0,0.0,23.2,False,False,True
+2025-09,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00079,C0079,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-09,S00080,C0080,Pro,monthly,Startup,Social,63.2,63.2,0.0,0.0,True,False,False
+2025-09,S00082,C0082,Basic,monthly,Startup,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-09,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00084,C0084,Basic,monthly,SMB,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-09,S00085,C0085,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00086,C0086,Business,monthly,SMB,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-09,S00089,C0089,Pro,monthly,SMB,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00090,C0090,Pro,annual,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00091,C0091,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00092,C0092,Business,monthly,Startup,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-09,S00093,C0093,Pro,annual,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-09,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00095,C0095,Basic,monthly,SMB,Referral,26.1,26.1,26.1,0.0,True,True,False
+2025-09,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-09,S00098,C0098,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-09,S00099,C0099,Basic,monthly,Startup,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-09,S00101,C0101,Business,monthly,SMB,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-09,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-09,S00103,C0103,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00105,C0105,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00106,C0106,Pro,monthly,Startup,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-09,S00107,C0107,Pro,monthly,Mid-Market,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00109,C0109,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-09,S00110,C0110,Basic,monthly,SMB,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-09,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-09,S00112,C0112,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-09,S00113,C0113,Business,monthly,SMB,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-09,S00114,C0114,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00115,C0115,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-09,S00116,C0116,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-09,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00122,C0122,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00123,C0123,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00124,C0124,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00125,C0125,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00126,C0126,Business,monthly,SMB,Referral,134.1,134.1,0.0,0.0,True,False,False
+2025-09,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00128,C0128,Business,annual,Startup,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-09,S00129,C0129,Business,monthly,SMB,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-09,S00130,C0130,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00132,C0132,Basic,annual,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00134,C0134,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00135,C0135,Basic,annual,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00137,C0137,Basic,monthly,Startup,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-09,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-09,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00140,C0140,Business,monthly,Mid-Market,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-09,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00146,C0146,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-09,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-09,S00149,C0149,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00151,C0151,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-09,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-09,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-09,S00155,C0155,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-09,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-09,S00158,C0158,Business,monthly,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-09,S00159,C0159,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-09,S00160,C0160,Basic,monthly,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00162,C0162,Basic,monthly,SMB,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00164,C0164,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-09,S00165,C0165,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00166,C0166,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-09,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-09,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00173,C0173,Business,monthly,SMB,Organic,119.2,119.2,0.0,0.0,True,False,False
+2025-09,S00174,C0174,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00175,C0175,Business,annual,Startup,Social,119.2,119.2,0.0,0.0,True,False,False
+2025-09,S00176,C0176,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-09,S00177,C0177,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-09,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-09,S00179,C0179,Basic,monthly,Startup,Organic,29.0,29.0,29.0,0.0,True,True,False
+2025-09,S00180,C0180,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00002,C0002,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00003,C0003,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-10,S00004,C0004,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00005,C0005,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00006,C0006,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-10,S00008,C0008,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-10,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00011,C0011,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00013,C0013,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00014,C0014,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00015,C0015,Pro,annual,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00016,C0016,Pro,monthly,SMB,Referral,63.2,63.2,0.0,0.0,True,False,False
+2025-10,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00019,C0019,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00020,C0020,Basic,annual,Startup,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-10,S00021,C0021,Basic,monthly,Mid-Market,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-10,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-10,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00024,C0024,Pro,monthly,Startup,Paid Search,71.1,71.1,71.1,0.0,True,True,False
+2025-10,S00025,C0025,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00026,C0026,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-10,S00027,C0027,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-10,S00028,C0028,Basic,monthly,Mid-Market,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00029,C0029,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00030,C0030,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-10,S00034,C0034,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00035,C0035,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-10,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-10,S00037,C0037,Basic,monthly,SMB,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-10,S00038,C0038,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-10,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00040,C0040,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00042,C0042,Business,monthly,SMB,Social,134.1,134.1,0.0,0.0,True,False,False
+2025-10,S00043,C0043,Pro,annual,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-10,S00048,C0048,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00049,C0049,Pro,annual,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00050,C0050,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00051,C0051,Business,annual,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-10,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00055,C0055,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-10,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-10,S00057,C0057,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-10,S00059,C0059,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00060,C0060,Basic,monthly,Startup,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-10,S00061,C0061,Pro,annual,SMB,Referral,79.0,79.0,79.0,0.0,True,True,False
+2025-10,S00062,C0062,Basic,monthly,Startup,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00067,C0067,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-10,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,0.0,0.0,True,False,False
+2025-10,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2025-10,S00071,C0071,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00073,C0073,Pro,annual,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-10,S00075,C0075,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00076,C0076,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-10,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00079,C0079,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-10,S00080,C0080,Pro,monthly,Startup,Social,63.2,63.2,0.0,0.0,True,False,False
+2025-10,S00081,C0081,Basic,monthly,SMB,Organic,29.0,29.0,29.0,0.0,True,True,False
+2025-10,S00082,C0082,Basic,monthly,Startup,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-10,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00084,C0084,Basic,monthly,SMB,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-10,S00085,C0085,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00086,C0086,Business,monthly,SMB,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-10,S00089,C0089,Pro,monthly,SMB,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00090,C0090,Pro,annual,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00091,C0091,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00092,C0092,Business,monthly,Startup,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-10,S00093,C0093,Pro,annual,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-10,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00095,C0095,Basic,monthly,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-10,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-10,S00098,C0098,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-10,S00099,C0099,Basic,monthly,Startup,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-10,S00101,C0101,Business,monthly,SMB,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-10,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-10,S00103,C0103,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00105,C0105,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00106,C0106,Pro,monthly,Startup,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-10,S00107,C0107,Pro,monthly,Mid-Market,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00109,C0109,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-10,S00110,C0110,Basic,monthly,SMB,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-10,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-10,S00112,C0112,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-10,S00113,C0113,Business,monthly,SMB,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-10,S00114,C0114,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00115,C0115,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-10,S00116,C0116,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-10,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00122,C0122,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00123,C0123,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00124,C0124,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00125,C0125,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00126,C0126,Business,monthly,SMB,Referral,134.1,134.1,0.0,0.0,True,False,False
+2025-10,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00128,C0128,Business,annual,Startup,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-10,S00129,C0129,Business,monthly,SMB,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-10,S00130,C0130,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00132,C0132,Basic,annual,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00134,C0134,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00135,C0135,Basic,annual,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00137,C0137,Basic,monthly,Startup,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-10,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-10,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00140,C0140,Business,monthly,Mid-Market,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-10,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00146,C0146,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-10,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-10,S00149,C0149,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00151,C0151,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-10,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-10,S00153,C0153,Basic,monthly,Startup,Organic,26.1,26.1,26.1,0.0,True,True,False
+2025-10,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-10,S00155,C0155,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-10,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-10,S00158,C0158,Business,monthly,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-10,S00159,C0159,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-10,S00160,C0160,Basic,monthly,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00162,C0162,Basic,monthly,SMB,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00164,C0164,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-10,S00165,C0165,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00166,C0166,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-10,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-10,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00173,C0173,Business,monthly,SMB,Organic,119.2,119.2,0.0,0.0,True,False,False
+2025-10,S00174,C0174,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00175,C0175,Business,annual,Startup,Social,119.2,119.2,0.0,0.0,True,False,False
+2025-10,S00176,C0176,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-10,S00177,C0177,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-10,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00179,C0179,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-10,S00180,C0180,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00002,C0002,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00003,C0003,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-11,S00004,C0004,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00005,C0005,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00006,C0006,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-11,S00008,C0008,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-11,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00011,C0011,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00012,C0012,Pro,monthly,Startup,Referral,79.0,79.0,79.0,0.0,True,True,False
+2025-11,S00013,C0013,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00014,C0014,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00015,C0015,Pro,annual,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00016,C0016,Pro,monthly,SMB,Referral,63.2,63.2,0.0,0.0,True,False,False
+2025-11,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00019,C0019,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00020,C0020,Basic,annual,Startup,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-11,S00021,C0021,Basic,monthly,Mid-Market,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-11,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-11,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00024,C0024,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-11,S00025,C0025,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00026,C0026,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-11,S00027,C0027,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-11,S00028,C0028,Basic,monthly,Mid-Market,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00029,C0029,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00030,C0030,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-11,S00034,C0034,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00035,C0035,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-11,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-11,S00037,C0037,Basic,monthly,SMB,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-11,S00038,C0038,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-11,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00040,C0040,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00042,C0042,Business,monthly,SMB,Social,134.1,134.1,0.0,0.0,True,False,False
+2025-11,S00043,C0043,Pro,annual,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-11,S00046,C0046,Business,annual,Startup,Organic,149.0,149.0,149.0,0.0,True,True,False
+2025-11,S00048,C0048,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00049,C0049,Pro,annual,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00050,C0050,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00051,C0051,Business,annual,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-11,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00055,C0055,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-11,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-11,S00057,C0057,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-11,S00059,C0059,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00060,C0060,Basic,monthly,Startup,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-11,S00061,C0061,Pro,annual,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00062,C0062,Basic,monthly,Startup,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00064,C0064,Business,monthly,Mid-Market,Paid Search,149.0,149.0,149.0,0.0,True,True,False
+2025-11,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00067,C0067,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-11,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,0.0,0.0,True,False,False
+2025-11,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2025-11,S00071,C0071,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00073,C0073,Pro,annual,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-11,S00075,C0075,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00076,C0076,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-11,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00079,C0079,Basic,monthly,SMB,Organic,26.1,0.0,0.0,26.1,False,False,True
+2025-11,S00080,C0080,Pro,monthly,Startup,Social,63.2,63.2,0.0,0.0,True,False,False
+2025-11,S00081,C0081,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00082,C0082,Basic,monthly,Startup,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-11,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00084,C0084,Basic,monthly,SMB,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-11,S00085,C0085,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00086,C0086,Business,monthly,SMB,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-11,S00089,C0089,Pro,monthly,SMB,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00090,C0090,Pro,annual,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00091,C0091,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00092,C0092,Business,monthly,Startup,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-11,S00093,C0093,Pro,annual,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-11,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00095,C0095,Basic,monthly,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-11,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-11,S00098,C0098,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-11,S00099,C0099,Basic,monthly,Startup,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-11,S00101,C0101,Business,monthly,SMB,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-11,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-11,S00103,C0103,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00105,C0105,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00106,C0106,Pro,monthly,Startup,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-11,S00107,C0107,Pro,monthly,Mid-Market,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00109,C0109,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-11,S00110,C0110,Basic,monthly,SMB,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-11,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-11,S00112,C0112,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-11,S00113,C0113,Business,monthly,SMB,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-11,S00114,C0114,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00115,C0115,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-11,S00116,C0116,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-11,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00122,C0122,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00123,C0123,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00124,C0124,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00125,C0125,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00126,C0126,Business,monthly,SMB,Referral,134.1,134.1,0.0,0.0,True,False,False
+2025-11,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00128,C0128,Business,annual,Startup,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-11,S00129,C0129,Business,monthly,SMB,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-11,S00130,C0130,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00132,C0132,Basic,annual,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00134,C0134,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00135,C0135,Basic,annual,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00137,C0137,Basic,monthly,Startup,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-11,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-11,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00140,C0140,Business,monthly,Mid-Market,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-11,S00141,C0141,Pro,monthly,SMB,Organic,79.0,79.0,79.0,0.0,True,True,False
+2025-11,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00145,C0145,Business,monthly,Startup,Social,149.0,149.0,149.0,0.0,True,True,False
+2025-11,S00146,C0146,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-11,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-11,S00149,C0149,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00151,C0151,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-11,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-11,S00153,C0153,Basic,monthly,Startup,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-11,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-11,S00155,C0155,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-11,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-11,S00158,C0158,Business,monthly,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-11,S00159,C0159,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-11,S00160,C0160,Basic,monthly,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00161,C0161,Pro,monthly,Mid-Market,Referral,79.0,79.0,79.0,0.0,True,True,False
+2025-11,S00162,C0162,Basic,monthly,SMB,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00164,C0164,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-11,S00165,C0165,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00166,C0166,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-11,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-11,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00173,C0173,Business,monthly,SMB,Organic,119.2,119.2,0.0,0.0,True,False,False
+2025-11,S00174,C0174,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00175,C0175,Business,annual,Startup,Social,119.2,119.2,0.0,0.0,True,False,False
+2025-11,S00176,C0176,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-11,S00177,C0177,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-11,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00179,C0179,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-11,S00180,C0180,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00002,C0002,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00003,C0003,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-12,S00004,C0004,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00005,C0005,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00006,C0006,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-12,S00008,C0008,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00009,C0009,Basic,monthly,Mid-Market,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-12,S00010,C0010,Basic,monthly,Mid-Market,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00011,C0011,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00012,C0012,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00013,C0013,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00014,C0014,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00015,C0015,Pro,annual,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00016,C0016,Pro,monthly,SMB,Referral,63.2,63.2,0.0,0.0,True,False,False
+2025-12,S00018,C0018,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00019,C0019,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00020,C0020,Basic,annual,Startup,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-12,S00021,C0021,Basic,monthly,Mid-Market,Paid Search,23.2,0.0,0.0,23.2,False,False,True
+2025-12,S00022,C0022,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00023,C0023,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00024,C0024,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-12,S00025,C0025,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00026,C0026,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00027,C0027,Basic,monthly,Mid-Market,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-12,S00028,C0028,Basic,monthly,Mid-Market,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00029,C0029,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00030,C0030,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00032,C0032,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00033,C0033,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-12,S00034,C0034,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00035,C0035,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-12,S00036,C0036,Business,monthly,SMB,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-12,S00037,C0037,Basic,monthly,SMB,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-12,S00038,C0038,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-12,S00039,C0039,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00040,C0040,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00041,C0041,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00042,C0042,Business,monthly,SMB,Social,134.1,134.1,0.0,0.0,True,False,False
+2025-12,S00043,C0043,Pro,annual,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00045,C0045,Basic,monthly,SMB,Paid Search,26.1,26.1,0.0,0.0,True,False,False
+2025-12,S00046,C0046,Business,annual,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00048,C0048,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00049,C0049,Pro,annual,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00050,C0050,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00051,C0051,Business,annual,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00052,C0052,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00053,C0053,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00055,C0055,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-12,S00056,C0056,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-12,S00057,C0057,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00058,C0058,Basic,annual,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-12,S00059,C0059,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00060,C0060,Basic,monthly,Startup,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-12,S00061,C0061,Pro,annual,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00062,C0062,Basic,monthly,Startup,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00063,C0063,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00064,C0064,Business,monthly,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00066,C0066,Pro,monthly,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00067,C0067,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00068,C0068,Business,monthly,SMB,Referral,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00069,C0069,Business,monthly,Startup,Referral,119.2,119.2,0.0,0.0,True,False,False
+2025-12,S00071,C0071,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00072,C0072,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00073,C0073,Pro,annual,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-12,S00075,C0075,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00076,C0076,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-12,S00078,C0078,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00080,C0080,Pro,monthly,Startup,Social,63.2,63.2,0.0,0.0,True,False,False
+2025-12,S00081,C0081,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00082,C0082,Basic,monthly,Startup,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-12,S00083,C0083,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00084,C0084,Basic,monthly,SMB,Social,26.1,26.1,0.0,0.0,True,False,False
+2025-12,S00085,C0085,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00086,C0086,Business,monthly,SMB,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00089,C0089,Pro,monthly,SMB,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00090,C0090,Pro,annual,SMB,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00091,C0091,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00092,C0092,Business,monthly,Startup,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00093,C0093,Pro,annual,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-12,S00094,C0094,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00095,C0095,Basic,monthly,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-12,S00097,C0097,Basic,monthly,SMB,Paid Search,23.2,23.2,0.0,0.0,True,False,False
+2025-12,S00098,C0098,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-12,S00099,C0099,Basic,monthly,Startup,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-12,S00101,C0101,Business,monthly,SMB,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00102,C0102,Business,monthly,Startup,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00103,C0103,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00105,C0105,Basic,annual,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00106,C0106,Pro,monthly,Startup,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-12,S00107,C0107,Pro,monthly,Mid-Market,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00109,C0109,Pro,monthly,SMB,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-12,S00110,C0110,Basic,monthly,SMB,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-12,S00111,C0111,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-12,S00112,C0112,Business,monthly,Mid-Market,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00113,C0113,Business,monthly,SMB,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00114,C0114,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00115,C0115,Basic,annual,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-12,S00116,C0116,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00117,C0117,Basic,annual,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00118,C0118,Pro,annual,Mid-Market,Referral,71.1,71.1,0.0,0.0,True,False,False
+2025-12,S00119,C0119,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00122,C0122,Pro,monthly,Startup,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00123,C0123,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00124,C0124,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00125,C0125,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00126,C0126,Business,monthly,SMB,Referral,134.1,134.1,0.0,0.0,True,False,False
+2025-12,S00127,C0127,Basic,monthly,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00128,C0128,Business,annual,Startup,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-12,S00129,C0129,Business,monthly,SMB,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00130,C0130,Pro,monthly,SMB,Paid Search,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00132,C0132,Basic,annual,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00133,C0133,Basic,monthly,SMB,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00134,C0134,Pro,monthly,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00135,C0135,Basic,annual,Mid-Market,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00136,C0136,Pro,monthly,Mid-Market,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00137,C0137,Basic,monthly,Startup,Organic,23.2,23.2,0.0,0.0,True,False,False
+2025-12,S00138,C0138,Business,monthly,Mid-Market,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-12,S00139,C0139,Basic,monthly,Startup,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00140,C0140,Business,monthly,Mid-Market,Organic,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00141,C0141,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00142,C0142,Basic,monthly,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00143,C0143,Pro,annual,Startup,Social,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00145,C0145,Business,monthly,Startup,Social,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00146,C0146,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00147,C0147,Business,monthly,Startup,Paid Search,119.2,119.2,0.0,0.0,True,False,False
+2025-12,S00148,C0148,Basic,annual,SMB,Referral,26.1,26.1,0.0,0.0,True,False,False
+2025-12,S00149,C0149,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00151,C0151,Basic,monthly,SMB,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-12,S00152,C0152,Basic,monthly,Startup,Referral,23.2,23.2,0.0,0.0,True,False,False
+2025-12,S00153,C0153,Basic,monthly,Startup,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-12,S00154,C0154,Business,monthly,Startup,Paid Search,134.1,134.1,0.0,0.0,True,False,False
+2025-12,S00155,C0155,Pro,monthly,SMB,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-12,S00157,C0157,Pro,monthly,Startup,Paid Search,71.1,71.1,0.0,0.0,True,False,False
+2025-12,S00158,C0158,Business,monthly,Mid-Market,Paid Search,149.0,149.0,0.0,0.0,True,False,False
+2025-12,S00159,C0159,Pro,monthly,Startup,Paid Search,63.2,63.2,0.0,0.0,True,False,False
+2025-12,S00160,C0160,Basic,monthly,Mid-Market,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00161,C0161,Pro,monthly,Mid-Market,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00162,C0162,Basic,monthly,SMB,Social,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00164,C0164,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-12,S00165,C0165,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00166,C0166,Basic,monthly,Startup,Referral,29.0,0.0,0.0,29.0,False,False,True
+2025-12,S00167,C0167,Basic,monthly,Startup,Referral,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00168,C0168,Basic,monthly,SMB,Organic,26.1,26.1,0.0,0.0,True,False,False
+2025-12,S00169,C0169,Business,monthly,SMB,Organic,134.1,134.1,0.0,0.0,True,False,False
+2025-12,S00170,C0170,Basic,annual,SMB,Paid Search,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00171,C0171,Pro,monthly,Mid-Market,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00172,C0172,Pro,monthly,Startup,Referral,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00173,C0173,Business,monthly,SMB,Organic,119.2,119.2,0.0,0.0,True,False,False
+2025-12,S00174,C0174,Pro,monthly,Startup,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00175,C0175,Business,annual,Startup,Social,119.2,119.2,0.0,0.0,True,False,False
+2025-12,S00176,C0176,Pro,monthly,SMB,Organic,79.0,79.0,0.0,0.0,True,False,False
+2025-12,S00177,C0177,Pro,monthly,Mid-Market,Organic,71.1,71.1,0.0,0.0,True,False,False
+2025-12,S00178,C0178,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00179,C0179,Basic,monthly,Startup,Organic,29.0,29.0,0.0,0.0,True,False,False
+2025-12,S00180,C0180,Basic,monthly,SMB,Organic,29.0,29.0,0.0,0.0,True,False,False
